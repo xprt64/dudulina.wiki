@@ -1,1 +1,1 @@
-Welcome to the dudulina wiki!
+![](https://yuml.me/xprt64/dudulina.svg)Welcome to the dudulina wiki!
